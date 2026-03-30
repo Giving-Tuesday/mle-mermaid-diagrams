@@ -1,0 +1,15 @@
+{
+  "name": "mle-process-diagrams",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mermaid.js diagrams for GivingTuesday MLE Processes (FY-aligned)",
+  "scripts": {
+    "build": "node build.mjs all",
+    "build:svg": "node build.mjs svg",
+    "build:png": "node build.mjs png",
+    "clean": "node build.mjs clean"
+  },
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "^11.4.0"
+  }
+}

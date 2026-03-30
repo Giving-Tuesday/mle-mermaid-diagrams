@@ -1,0 +1,30 @@
+---
+title: KR Review Discussion Process (Individual)
+---
+flowchart LR
+    A["On Track to Achieve KR"]
+
+    A -- Yes --> B["Any other evidence that<br/>underlying Objective is<br/>being met?"]
+    B -- Yes --> C["Great, keep going"]
+    B -- No --> D["Do we need to<br/>change the KR?"]
+
+    A -- No --> E{"Why Not?"}
+
+    E --> F["External Blockers"]
+    E --> G["Cooperation Problems"]
+    E --> H["I don't have the skills"]
+    E --> I["Team Priorities<br/>have changed"]
+
+    F --> F1["What do you need to<br/>unblock these?"]
+    G --> G1["What is required to<br/>overcome these?"]
+    H --> H1["How can these skills be<br/>resourced in others or<br/>upskilled in you?"]
+    I --> I1["Is this a<br/>permanent change?"]
+
+    style A fill:#CAC7F8,stroke:#001548,color:#001548
+    style E fill:#FDF7F7,stroke:#ED132E,color:#001548
+    style C fill:#6CF4FF,stroke:#001548,color:#001548
+    style D fill:#6CF4FF,stroke:#001548,color:#001548
+    style F1 fill:#6CF4FF,stroke:#001548,color:#001548
+    style G1 fill:#6CF4FF,stroke:#001548,color:#001548
+    style H1 fill:#6CF4FF,stroke:#001548,color:#001548
+    style I1 fill:#6CF4FF,stroke:#001548,color:#001548
