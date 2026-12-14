@@ -39,7 +39,7 @@ function buildPng() {
     const input = join(SRC_DIR, file);
     const output = join(OUT_DIR, `${name}.png`);
     console.log(`PNG: ${name}`);
-    run(`"${MMDC}" -i "${input}" -o "${output}" -c "${CONFIG}" -b white -w 1200`);
+    run(`"${MMDC}" -i "${input}" -o "${output}" -c "${CONFIG}" -b white --size 1200`);
   }
 }
 
