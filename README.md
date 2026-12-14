@@ -6,7 +6,7 @@ These diagrams were originally embedded in a Google Doc (exported as PDF). The A
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) (v18 or later)
+- [Node.js](https://nodejs.org/) (v22.13 or later, required by mermaid-cli 12)
 
 ## Installation
 
@@ -15,7 +15,7 @@ cd diagrams
 npm install
 ```
 
-This installs `@mermaid-js/mermaid-cli` locally, which provides the `mmdc` command for rendering Mermaid diagrams.
+This installs `@mermaid-js/mermaid-cli` and its `puppeteer` peer dependency locally, which provides the `mmdc` command for rendering Mermaid diagrams.
 
 ## Building
 
